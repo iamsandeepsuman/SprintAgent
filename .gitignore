@@ -1,0 +1,18 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.DotSettings.user
+
+## IDE
+.idea/
+.vscode/
+
+## Build
+publish/
+out/
+
+## Secrets - never commit real appsettings with PAT
+appsettings.Development.json
